@@ -1,0 +1,7 @@
+{
+  "name": "Stylar AI 2.0",
+  "description": "A high-fidelity virtual try-on and outfit recommendation platform featuring AI wardrobe digitization, Body DNA profiling, and real-person rendering.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
